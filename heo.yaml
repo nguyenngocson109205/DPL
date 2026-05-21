@@ -1,0 +1,11 @@
+# Đường dẫn gốc tới bộ dữ liệu
+path: C:/Users/nguye/Downloads/demopPig/dataset_heo
+
+# Đường dẫn tới các thư mục con chứa ảnh
+train: images/train
+val: images/val
+test: images/test
+
+# Số lượng nhãn và tên nhãn
+nc: 1
+names: ['pig']
